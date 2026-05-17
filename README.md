@@ -64,6 +64,25 @@ Toutes les données sont consignées dans `winkey.log` avec un format structuré
 
 ## Grade
 
-> En cours d'evaluation
+<img src="./utils/105.png" alt="Grade" width="150">
 
-<!-- <img src="./utils/125.png" alt="Grade" width="150"> -->
+<br>
+
+## Authors
+
+<table>
+	<tr>
+		<td align="center">
+			<a href="https://github.com/0xOnyx" target="_blank">
+				<img src="https://img.icons8.com/?size=100&id=tZuAOUGm9AuS&format=png&color=000000" width="40" alt="GitHub Icon"/><br>
+				<b>Jérémy</b>
+			</a>
+		</td>
+		<td align="center">
+			<a href="https://github.com/aceyzz" target="_blank">
+				<img src="https://img.icons8.com/?size=100&id=tZuAOUGm9AuS&format=png&color=000000" width="40" alt="GitHub Icon"/><br>
+				<b>Cédric</b>
+			</a>
+		</td>
+	</tr>
+</table>
